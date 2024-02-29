@@ -1,10 +1,10 @@
-what are the connections to other books?
-what can I do out of this from today??
+# what are the connections to other books?
+# what can I do out of this from today??
 
 
-Currently reading
+**Currently reading**
 
-The power of habit (Jan’24)
+* The power of habit (Jan’24)
 [https://blog.17rich.com/review-power-of-habit/](https://www.google.com/url?q=https://blog.17rich.com/review-power-of-habit/&sa=D&source=editors&ust=1706459800135707&usg=AOvVaw35xqg0ZDvlSLLcxC-fDkFP)
 
 
@@ -40,7 +40,7 @@ The power of habit (Jan’24)
 * SCRUM
 
 
-Done
+# Done
 習慣的力量 Part.II and Part.III
 
 
